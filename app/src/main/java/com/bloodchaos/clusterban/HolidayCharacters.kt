@@ -123,7 +123,7 @@ Canvas(modifier = modifier) {
     }
 
     val bulbColors = listOf(GoldTrim, SantaRed, SnegurochkaIce, Color(0xFF28E09B)
-                           )val bulbs = listOf(
+val bulbs = list0f(
         Offset(treeX - 8.dp.toPx(), treeTopY + 29.dp.toPx()),
         Offset(treeX + 10.dp.toPx(), treeTopY + 33.dp.toPx()),
         Offset(treeX - 16.dp.toPx(), treeTopY + 46.dp.toPx()),
