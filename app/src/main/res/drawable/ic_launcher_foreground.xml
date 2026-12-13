@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Люкс золотой щит -->
+    <path
+        android:pathData="M54,24 L76,33 L76,53 C76,68 66.5,79.5 54,85 C41.5,79.5 32,68 32,53 L32,33 Z"
+        android:fillColor="#26EDD08A"
+        android:strokeColor="#FFEDD08A"
+        android:strokeWidth="2.8"/>
+    <!-- Корона сверху щита -->
+    <path
+        android:pathData="M42,31 L45,23 L50,28 L54,21 L58,28 L63,23 L66,31 Z"
+        android:fillColor="#FFFFD875"/>
+    <!-- Снежинка / прицел внутри щита -->
+    <path
+        android:pathData="M54,39 L54,71 M40,47 L68,63 M68,47 L40,63"
+        android:strokeColor="#FFFFE6A3"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"/>
+    <!-- Ветки снежинки -->
+    <path
+        android:pathData="M50,43 L54,47 L58,43 M50,67 L54,63 L58,67 M43,51 L48,51.5 L45.5,56 M65,59 L60,58.5 L62.5,54"
+        android:strokeColor="#FFFFE6A3"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"/>
+    <!-- Рубиновое сердце в центре -->
+    <path
+        android:pathData="M54,51 L58,55 L54,59 L50,55 Z"
+        android:fillColor="#FFE5485D"/>
+</vector>
