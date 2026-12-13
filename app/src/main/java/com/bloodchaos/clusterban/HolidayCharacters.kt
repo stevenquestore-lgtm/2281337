@@ -32,7 +32,7 @@ private val PineLight = Color(0xFF197556)
 fun SantaAndSnegurochkaScene(
 modifier: Modifier = Modifier,
 celebrationBurst: Float = 0f
- {
+) {
 val infinite = rememberInfiniteTransition(label = "holiday_scene")
     val wavePhase by infinite.animateFloat(
     initialValue = 0f,
@@ -122,8 +122,8 @@ Canvas(modifier = modifier) {
         )
     }
 
-    val bulbColors = listOf(GoldTrim, SantaRed, SnegurochkaIce, Color(0xFF28E09B)
-val bulbs = list0f(
+    val bulbColors = listOf(GoldTrim, SantaRed, SnegurochkaIce, Color(0xFF28E09B))
+val bulbs = listOf(
         Offset(treeX - 8.dp.toPx(), treeTopY + 29.dp.toPx()),
         Offset(treeX + 10.dp.toPx(), treeTopY + 33.dp.toPx()),
         Offset(treeX - 16.dp.toPx(), treeTopY + 46.dp.toPx()),
