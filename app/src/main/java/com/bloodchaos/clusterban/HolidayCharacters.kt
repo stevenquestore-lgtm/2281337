@@ -32,7 +32,7 @@ private val PineLight = Color(0xFF197556)
 fun SantaAndSnegurochkaScene(
 modifier: Modifier = Modifier,
 celebrationBurst: Float = 0f
-) {
+ {
 val infinite = rememberInfiniteTransition(label = "holiday_scene")
     val wavePhase by infinite.animateFloat(
     initialValue = 0f,
